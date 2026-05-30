@@ -1,0 +1,8 @@
+[{
+ "relation": ["delegate_permission/common.handle_all_urls"],
+ "target": {
+  "namespace": "android_app",
+  "package_name": "io.github.navybye15.twa",
+  "sha256_cert_fingerprints": ["AC:55:A1:C6:DE:2C:15:DE:9C:80:D5:0E:77:5F:08:43:77:B7:CA:74:13:8D:98:3D:CA:E2:80:BA:B2:C0:87:F0"]
+ }
+}]
